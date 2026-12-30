@@ -1,44 +1,48 @@
 
-# 🛡️ AI-Powered Phishing Website Detection & Classification
+# 🛡️ AI-Powered Phishing Website Detection & Classification System
 
 <p align="center">
-  <b>Detect Phishing. Stay Secure. Browse Safely.</b>
+  <b>Detect Threats. Identify Phishing. Stay Secure.</b>
 </p>
 
 ## 🌐 About the Project
 
-An intelligent cybersecurity application that uses **Machine Learning** to detect and classify phishing websites. It analyzes website URLs to identify potential online threats and helps users distinguish between legitimate and malicious websites.
+An intelligent cybersecurity application that leverages Machine Learning to detect and classify phishing websites. The system analyzes website URLs, extracts suspicious characteristics, and uses advanced classification algorithms to identify potentially malicious websites.
+
+Built with a modern React frontend, Python Flask backend, and MongoDB database, the platform provides URL scanning, risk identification, prediction results, and scan history management.
 
 ## ✨ Key Features
 
-- 🔍 **Phishing Detection** – Identifies suspicious website URLs.
-- 🤖 **Machine Learning** – Uses ML algorithms for website classification.
-- 🛡️ **Security Analysis** – Helps protect users from phishing attacks.
-- ⚡ **Instant Prediction** – Displays website classification results.
-- 💻 **Interactive Interface** – Simple and user-friendly web application.
+- 🔍 **URL Detection** – Analyze website URLs for phishing threats.
+- 🤖 **Machine Learning** – Random Forest and XGBoost classification.
+- 🛡️ **Risk Analysis** – Identify suspicious URL characteristics.
+- 📊 **Prediction Results** – Display phishing or legitimate classifications.
+- 👤 **User Authentication** – Secure registration and login.
+- 📜 **Scan History** – Access previously scanned URLs.
+- ⚙️ **Admin Dashboard** – Monitor users and system activities.
 
 ## 🧰 Tech Stack
 
-| Technology | Usage |
-|---|---|
-| 🐍 Python | Backend |
-| 🌶️ Flask | Web Framework |
-| 🤖 Machine Learning | Detection & Classification |
-| 🎨 HTML5 & CSS3 | Frontend Design |
-| ⚡ JavaScript | Interactivity |
-| 🗄️ MySQL | Database |
+- **Frontend:** React.js, Tailwind CSS
+- **Backend:** Python, Flask
+- **Database:** MongoDB, PyMongo
+- **Machine Learning:** Scikit-learn, Random Forest, XGBoost
+- **Data Processing:** Pandas, NumPy
+- **API Communication:** Axios
+- **URL Extraction:** tldextract
+- **Model Storage:** Joblib
 
-## 🎯 Project Objective
+## 🎯 Objective
 
-To develop an intelligent phishing detection system that enhances online security by identifying potentially fraudulent websites using Machine Learning techniques.
+To develop an intelligent and reliable phishing detection solution that enhances cybersecurity by identifying potentially fraudulent websites through Machine Learning-based URL analysis.
 
 ## 👨‍💻 Developed By
 
 **G. Jegan**  
-*M.Sc. Computer Science*
+M.Sc. Computer Science
 
 ---
 
 <p align="center">
-  🛡️ <b>Stay Alert. Stay Protected. Stay Secure.</b>
+  🔐 <b>Think Before You Click. Stay Cyber Safe!</b>
 </p>
